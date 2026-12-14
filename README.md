@@ -22,11 +22,23 @@
 
 ## 👨‍💻 About Me
 
-- 🔹 **5+ years of IT experience**, with **4+ years in Business Intelligence & Analytics**
-- 🔹 Specialized in **Power BI, DAX, Power Query, SQL, Microsoft Fabric & Azure Data Services**
-- 🔹 Strong experience in **end-to-end BI solutions** — data ingestion → modeling → visualization → governance
-- 🔹 Built **enterprise-grade dashboards** with RLS, scheduled refresh, gateways & performance-optimized models
-- 🔹 Passionate about transforming **raw data into decision-driven insights**
+I'm a **Power BI Developer and Microsoft Fabric BI Developer** with **5 years in Business Intelligence & Data Analytics**, currently at **Knowledge Excel Pvt Ltd, Delhi**. I turn messy, multi-source data into trusted semantic models and dashboards that business teams actually use.
+
+- 🏆 **Microsoft Certified: Power BI Data Analyst Associate (PL-300)** · 🥉 **3rd place, Event Management Challenge hackathon** (Oct 2025)
+- 📊 Build **enterprise Power BI dashboards and semantic models** with DAX, Power Query (M), SQL and star/snowflake modelling
+- 🏗️ Deliver **end-to-end Microsoft Fabric solutions**: Lakehouse, Warehouse, Dataflows Gen2, Pipelines and Copy Jobs on a **Medallion (Bronze → Silver → Gold)** architecture, including an **on-premises SQL → Fabric Lakehouse migration**
+- 🔐 Run **Power BI Service governance**: workspaces, apps, **Row-Level Security**, on-premises gateways and scheduled refresh
+- 🤝 Work directly with stakeholders on requirements and KPI definitions, then document and train users for 15–25+ person teams
+
+**📈 Impact so far**
+
+| Manual reporting effort | Report performance | Refresh success | Report adoption | Data inconsistencies |
+|:---:|:---:|:---:|:---:|:---:|
+| **↓ 40–50%** | **↑ 25–40% faster** | **99%** | **↑ 35%+** | **↓ 35%+** |
+
+🌍 **31 live Power BI projects** across 13 industries, from healthcare and hospitality to FMCG distribution and real estate: [**explore the portfolio →**](https://vizbyraj.netlify.app/)
+
+📍 Delhi, India · Open to **Power BI / BI Developer** roles in **India and Dubai / UAE** · 📫 [vizbyraj@gmail.com](mailto:vizbyraj@gmail.com)
 
 ---
 
