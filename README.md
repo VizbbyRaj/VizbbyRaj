@@ -44,12 +44,15 @@ I'm a **Power BI Developer and Microsoft Fabric BI Developer** with **5 years in
 
 ## 🚀 What I Do
 
-- 📊 Design **interactive Power BI dashboards**
-- 🧠 Build **robust semantic models** (Star & Snowflake)
-- 🔁 Develop **ETL/ELT pipelines** using Fabric & Azure Data Factory
-- 🔐 Implement **Row-Level Security (RLS)** & governance
-- ⚡ Automate workflows using **Power Automate**
-- 📈 Deliver KPI-driven insights for business stakeholders
+| | What I can do for your team |
+|---|---|
+| 🎯 **Requirements → KPIs** | Run requirement workshops with business users, define KPIs and turn them into a clear reporting plan |
+| 🏗️ **Data platform** | Stand up Microsoft Fabric Lakehouses / Warehouses and ADF pipelines, and migrate on-premises SQL reporting to the cloud |
+| 📊 **Reports that get used** | Interactive dashboards with drill-through, bookmarks, tooltips, mobile layouts and **paginated reports** (Power BI Report Builder) |
+| ⚡ **Fast, reliable models** | Tune slow reports with Performance Analyzer and Query Diagnostics; keep refreshes healthy with gateways and scheduling |
+| 🔐 **Secure sharing** | Workspaces, apps and **Row-Level Security** so each team sees only its own data |
+| 🔁 **Automation** | Automate alerts, approvals and data hand-offs with **Power Automate**, and Excel/VBA clean-up with Power Query |
+| 📚 **Adoption** | Documentation and hands-on user training that cut onboarding and support effort by ~30% |
 
 ---
 
@@ -207,11 +210,20 @@ Every project below has its own repository with a full write-up (pages, KPIs and
 
 ## 🧠 Skills Demonstrated
 
-- 📊 Data Modeling & Star Schema Design  
-- 🧮 Advanced DAX & Time Intelligence  
-- ⚙️ Power Query (M) Transformations  
-- 🚀 Power BI Service & Deployment Pipelines  
-- 📈 Business-Focused Dashboard Design  
+Proof, not just a list: each skill links to a repo where you can see it in a live report.
+
+| Skill | Where to see it |
+|---|---|
+| 🧮 **What-if parameters that turn Power BI into an app** | [BMI Calculator](https://github.com/VizbbyRaj/bmi-calculator) · [PPF Investment Calculator](https://github.com/VizbbyRaj/ppf-investment-calculator) |
+| 🤖 **Dynamic AI / smart narratives** that rewrite themselves with slicers | [Hospitality Portfolio Analytics](https://github.com/VizbbyRaj/hospitality-portfolio-analytics) · [Finance KPI — Actual vs Target](https://github.com/VizbbyRaj/finance-kpi-actual-vs-target) · [Meta Ads Report](https://github.com/VizbbyRaj/meta-ads-performance-report) |
+| 🔍 **Driver & risk analysis in DAX** (risk multipliers, segments, cohorts) | [HR Attrition Dashboard](https://github.com/VizbbyRaj/hr-attrition-dashboard) · [IT Support Ticket Dashboard](https://github.com/VizbbyRaj/it-support-ticket-dashboard) |
+| 📋 **Survey & market-research analytics** (MaxDiff, brand funnel, imagery) | [MaxDiff Analysis](https://github.com/VizbbyRaj/maxdiff-survey-working-model) · [Commercial Vehicle Brand Survey](https://github.com/VizbbyRaj/niq-commercial-vehicle-brand-survey-white-label) |
+| 🧩 **Custom visuals**: HTML content, Azure Maps, Zebra BI | [Design & Structural Benchmarking](https://github.com/VizbbyRaj/design-and-structural-benchmarking-tool-birla-estates) · [Event Management](https://github.com/VizbbyRaj/event-management-dashboard-2017-2025) · [RTO Vehicle Registration](https://github.com/VizbbyRaj/rto-vehicle-registration-analysis-white-label) |
+| 🏢 **Multi-page executive apps** with landing pages and button navigation | [Real Estates Operational Health Check](https://github.com/VizbbyRaj/real-estates-operational-health-check-monitor) · [Commercial Mall Dashboard](https://github.com/VizbbyRaj/commercial-mall-dashboard) |
+| 📱 **Mobile layouts & dark-theme design** | [Super Store Dashboard](https://github.com/VizbbyRaj/super-store-dashboard-with-mobile-view) · [Footwear Sales](https://github.com/VizbbyRaj/footwear-sales-dashboard) · [Supply Chain](https://github.com/VizbbyRaj/supply-chain-management-dashboard) |
+| 🏷️ **White-label templates** ready to rebrand for any client | [MaxDiff — White Label](https://github.com/VizbbyRaj/market-research-survey-maxdiff-white-label) · [Brand Survey — White Label](https://github.com/VizbbyRaj/niq-commercial-vehicle-brand-survey-white-label) · [RTO — White Label](https://github.com/VizbbyRaj/rto-vehicle-registration-analysis-white-label) |
+| 📈 **Time intelligence & variance analysis** (YoY, MoM, actual vs target) | [Footwear Sales](https://github.com/VizbbyRaj/footwear-sales-dashboard) · [Finance KPI](https://github.com/VizbbyRaj/finance-kpi-actual-vs-target) · [Retail Sales Analysis](https://github.com/VizbbyRaj/sales-analysis-dashboard) |
+| ☁️ **Azure & on-premises sources** (Azure SQL, Blob Storage, on-prem gateway) | [IMDb Box Office Insights](https://github.com/VizbbyRaj/imdb-box-office-insights-indian-cinema) · [Super Store Dashboard](https://github.com/VizbbyRaj/super-store-dashboard-with-mobile-view) · [Event Management](https://github.com/VizbbyRaj/event-management-dashboard-2017-2025) |
 
 ---
 
