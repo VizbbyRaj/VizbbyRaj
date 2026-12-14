@@ -36,7 +36,7 @@ I'm a **Power BI Developer and Microsoft Fabric BI Developer** with **5 years in
 |:---:|:---:|:---:|:---:|:---:|
 | **↓ 40–50%** | **↑ 25–40% faster** | **99%** | **↑ 35%+** | **↓ 35%+** |
 
-🌍 **31 live Power BI projects** across 13 industries, from healthcare and hospitality to FMCG distribution and real estate: [**explore the portfolio →**](https://vizbyraj.netlify.app/)
+🌍 **24 live Power BI projects** across 13 industries, from healthcare and hospitality to FMCG distribution and real estate: [**explore the portfolio →**](https://vizbyraj.netlify.app/)
 
 📍 Delhi, India · Open to **Power BI / BI Developer** roles in **India and Dubai / UAE** · 📫 [vizbyraj@gmail.com](mailto:vizbyraj@gmail.com)
 
