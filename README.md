@@ -110,20 +110,20 @@ Every project below has its own repository with a full write-up (pages, KPIs and
 
 ### Digital Marketing & Ads
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**Google Ads Lead Generation Report**](https://github.com/VizbbyRaj/google-ads-lead-generation-report) | A four-page Google Ads lead-gen report: spend, CTR, CPC, conversions, conversion rate and cost per conversion by campaign type, with conversion breakdowns, keyword… | ✔ Google Ads<br>✔ Keywords<br>✔ Excel source<br>✔ 4 report pages | [📂 Repo](https://github.com/VizbbyRaj/google-ads-lead-generation-report)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiN2Q2ZWUzOGUtMjRhOS00Njg3LTk5NmEtYjA4NzI4OGZkNDMyIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**Meta Ads Performance Report**](https://github.com/VizbbyRaj/meta-ads-performance-report) | A lead-generation dashboard for Meta (Facebook, Instagram, Messenger, Audience Network) campaigns with a personalised greeting, dynamic spend narrative,… | ✔ Meta<br>✔ Lead generation<br>✔ Excel source<br>✔ 3 report pages | [📂 Repo](https://github.com/VizbbyRaj/meta-ads-performance-report)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNTY3OGFiZmMtNjU0MS00OWYzLTg3Y2YtMmE0NzNmNjY2NTg3IiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 
 ### E-commerce & Retail
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**Super Store Dashboard**](https://github.com/VizbbyRaj/super-store-dashboard-with-mobile-view) | The classic Superstore dataset reimagined: $2.3M sales and $286K profit by category, segment, ship mode, region and sub-category, a waterfall by year and region, a… | ✔ Superstore<br>✔ Mobile layout<br>✔ Waterfall<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/super-store-dashboard-with-mobile-view)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNjUyY2MxNjYtZTYwOS00MTJiLTgzYWUtM2YyMTJjMTYwZDFjIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 
 ### Sales & Finance
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**Retail Sales Analysis Dashboard**](https://github.com/VizbbyRaj/sales-analysis-dashboard) | Gross and net sales, units sold and returned vs last month, analysed by sales channel, sales manager, category, segment, ship mode and region — with a measure… | ✔ Sales managers<br>✔ Returns<br>✔ Q&A<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/sales-analysis-dashboard)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNjE0NDUyOTctMThkYS00MjVhLWI2YjMtMDkyN2I1Y2JkZTBlIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**Finance KPI — Actual vs Target**](https://github.com/VizbbyRaj/finance-kpi-actual-vs-target) | Tracks sales actual against target by month, team and individual salesperson — $18.9M actual vs target with a $367K shortfall — with variance bars and an AI smart… | ✔ Variance analysis<br>✔ Smart narrative<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/finance-kpi-actual-vs-target)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNzI2MDFlOGEtMDEzZC00YzQ0LWFlYzctNzk5NzFjYTAzZWQwIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
@@ -132,14 +132,14 @@ Every project below has its own repository with a full write-up (pages, KPIs and
 
 ### Sales & Distribution
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**UAE Distribution Report — Overview**](https://github.com/VizbbyRaj/uae-distribution-report-overview) | Beverage distribution report for the UAE: coverage of own and competitor beer brands across 2,596 outlets, draught vs packaged share of listings, tap share by market… | ✔ FMCG<br>✔ Distribution<br>✔ Market share<br>✔ 7 report pages | [📂 Repo](https://github.com/VizbbyRaj/uae-distribution-report-overview)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiZmUxNmY2YjUtMjIxYS00MGExLTllZmYtODdkOGRhYjIyM2E0IiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**PICOS Outlet Compliance Dashboard**](https://github.com/VizbbyRaj/picos-outlet-compliance-dashboard) | Measures outlet execution against the PICOS scorecard (availability, visibility, affordability) for a beer portfolio across 1,513 outlets, comparing current vs base… | ✔ FMCG<br>✔ Retail execution<br>✔ Compliance<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/picos-outlet-compliance-dashboard)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNmRjMmE2MjMtNTkzZi00NTVhLTljNmQtYjU1MWE5MmNkZjIzIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 
 ### HR & People
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**HR Attrition Dashboard**](https://github.com/VizbbyRaj/hr-attrition-dashboard) | Explains why employees leave: 16.1% attrition across 1,470 employees, the $6.8M replacement cost, and the drivers — overtime (2.9× risk), satisfaction scores, pay,… | ✔ Attrition<br>✔ Root-cause<br>✔ Risk segments<br>✔ 3 report pages | [📂 Repo](https://github.com/VizbbyRaj/hr-attrition-dashboard)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiMDRjMTU4MjUtODk4MS00M2M2LTk5NTItMmQwYTAzZmMwNDllIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**Competency Based Succession Model**](https://github.com/VizbbyRaj/ongc-competency-based-succession-model) | A succession-planning model that matches candidates to a target role (e.g. | ✔ Succession planning<br>✔ Competency matching<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/ongc-competency-based-succession-model)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiMGVhYTdkOGYtMjVmNy00ZjVkLTgzMDMtZmJmM2FmY2RhZGRlIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
@@ -147,14 +147,14 @@ Every project below has its own repository with a full write-up (pages, KPIs and
 
 ### Healthcare
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**Vital Signs — Health Systems 2018–2024**](https://github.com/VizbbyRaj/vital-signs-health-systems-2018-2024) | A data-story report comparing how health systems across countries absorbed the pandemic shock and recovered — ICU occupancy, A&E 4-hour performance, elective waiting… | ✔ Public health<br>✔ Storytelling<br>✔ Benchmarking<br>✔ 6 report pages | [📂 Repo](https://github.com/VizbbyRaj/vital-signs-health-systems-2018-2024)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiMzJiZTMzYTgtMzU2Yy00MzczLWE2NWMtYjQ1NmEwMmZlN2FkIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**Hospital Management Dashboard**](https://github.com/VizbbyRaj/hospital-management-dashboard) | Hospital operations and clinical analytics: 12,480 patients, admissions vs discharges, 83.8% bed occupancy, department-wise distribution, readmissions, treatment… | ✔ Hospital ops<br>✔ Clinical<br>✔ Patient experience<br>✔ 3 report pages | [📂 Repo](https://github.com/VizbbyRaj/hospital-management-dashboard)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiYjFhZWEzNGYtOTlmNy00Y2I1LWJhMmYtYjNhNmM3Mjc3ZmM0IiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 
 ### Real Estate & Construction
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**Indian Real Estate Market Dashboard**](https://github.com/VizbbyRaj/indian-real-estate-market-dashboard) | Insights for smarter property investment across six Indian cities: 1,000 properties, average price ₹26M, price per sq ft, rental yield, ROI by property type, days on… | ✔ Property market<br>✔ Investment<br>✔ India<br>✔ 3 report pages | [📂 Repo](https://github.com/VizbbyRaj/indian-real-estate-market-dashboard)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiMzk5YTJjY2QtYmFhNC00NWM2LTkyMDMtZmE5YTgyYjFhY2M4IiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**Co-Working Space Dashboard (MVP)**](https://github.com/VizbbyRaj/co-working-space-dashboard-mvp) | MVP version of the co-working dashboard with floor-level seat heat maps, revenue by source, opex categories, collection efficiency and a lead tracker. | ✔ Co-working<br>✔ Heat maps<br>✔ MVP<br>✔ 6 report pages | [📂 Repo](https://github.com/VizbbyRaj/co-working-space-dashboard-mvp)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiODRjN2IwYzMtMzBmOS00ZDY1LTg2MzMtZDRhYWExNGI1ODFiIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
@@ -164,7 +164,7 @@ Every project below has its own repository with a full write-up (pages, KPIs and
 
 ### Market Research & Surveys
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**Market Research Survey MaxDiff — White Label**](https://github.com/VizbbyRaj/market-research-survey-maxdiff-white-label) | White-label MaxDiff template with anonymised statement names — ready to rebrand for any client study ranking feature importance and reach. | ✔ MaxDiff<br>✔ White label<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/market-research-survey-maxdiff-white-label)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNDAyZTNkZmEtNjE5OC00MWQ0LWI1NWMtMDAyYTA0NjY1MDNlIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**Market Research Survey — MaxDiff Analysis**](https://github.com/VizbbyRaj/maxdiff-survey-working-model) | Working version of a MaxDiff (best–worst scaling) analysis ranking 25 vehicle features by relative importance and individual reach for 3,300 respondents across Nissan… | ✔ MaxDiff<br>✔ Automotive<br>✔ Survey<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/maxdiff-survey-working-model)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNzljNmE3MTEtOWU4ZC00MWVhLTljYTktMjE0MTFkYTY3NDI0IiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
@@ -172,34 +172,34 @@ Every project below has its own repository with a full write-up (pages, KPIs and
 
 ### Operations & Supply Chain
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**IT Support Ticket Dashboard**](https://github.com/VizbbyRaj/it-support-ticket-dashboard) | Service-desk analytics for 11.9K tickets: volume by month, type, queue and tags, resolution time by priority and country, the share resolved within 3 days and… | ✔ Service desk<br>✔ SLA<br>✔ Root cause<br>✔ 3 report pages | [📂 Repo](https://github.com/VizbbyRaj/it-support-ticket-dashboard)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiOWNhODQ5YzktYzIzNi00NDQ5LWI1MDgtMjg4OWYyOTczN2RmIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**Supply Chain Management Dashboard**](https://github.com/VizbbyRaj/supply-chain-management-dashboard) | A dark-themed supply chain overview: 61.5K orders, $12.3M sales and $1.3M profit, with on-time delivery (18%) and late-delivery risk (55%) KPIs, orders by segment,… | ✔ Supply chain<br>✔ Delivery risk<br>✔ Dark theme<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/supply-chain-management-dashboard)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiZWQ5NDVhNmItZmU4Yy00OTQwLWE0Y2MtNDUwNjQ1MDJhZDI4IiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 
 ### Hospitality & Events
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**Hospitality Portfolio Analytics**](https://github.com/VizbbyRaj/hospitality-portfolio-analytics) | Executive analytics for a portfolio of 7 Taj properties over FY2021–2026 (100,000 bookings): revenue, cost, profit, occupancy, ADR and guest satisfaction, with an… | ✔ Luxury hospitality<br>✔ AI narrative<br>✔ Loyalty<br>✔ 6 report pages | [📂 Repo](https://github.com/VizbbyRaj/hospitality-portfolio-analytics)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNGZiNTVjM2YtYjU1My00NjRiLTlkZjktOWU5N2FjMDI4ZjM4IiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**Event Management Dashboard 2017–2025**](https://github.com/VizbbyRaj/event-management-dashboard-2017-2025) | Analyses ~10K events over 2017–2025: $325M revenue, $206M investment and 58% ROI, with profitability by format and organiser, attendance vs registration, ratings,… | ✔ Events<br>✔ ROI<br>✔ Engagement<br>✔ 5 report pages | [📂 Repo](https://github.com/VizbbyRaj/event-management-dashboard-2017-2025)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiZmFmODc2OTQtMDU4Mi00MDlkLWJhYzctNjM5MmM1ZjVlMTRiIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 
 ### Media & Entertainment
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**IMDb Box Office Insights (Indian Cinema)**](https://github.com/VizbbyRaj/imdb-box-office-insights-indian-cinema) | Explores 604 Indian films: budgets, first-day and worldwide collections, ratings, runtime, industries, languages, OTT platforms and actor hit ratios — with a movie… | ✔ Movies<br>✔ Box office<br>✔ Search<br>✔ 5 report pages | [📂 Repo](https://github.com/VizbbyRaj/imdb-box-office-insights-indian-cinema)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiYTM3YTMwNTYtOGQxNC00NDE2LWFmMjktZGY2MDhlZjE1OGNkIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 
 ### Travel & Mobility
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**Flight Status Analysis Dashboard**](https://github.com/VizbbyRaj/flight-status-analysis-dashboard) | Monitors airline on-time, delay and cancellation performance by route and month, with a heatmap of popular times to fly, delay-duration buckets and cancellation… | ✔ Airlines<br>✔ Delays<br>✔ Heatmap<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/flight-status-analysis-dashboard)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNjM0MzVkNDYtN2FjMS00NjkxLTkyMTgtZjU1NjBlMTRiZTUzIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**RTO Vehicle Registration Analysis (White Label)**](https://github.com/VizbbyRaj/rto-vehicle-registration-analysis-white-label) | Unbranded edition of the RTO registration report: 329M registrations, 16-year trend, vehicle class and maker variance tables and a smart narrative. | ✔ Government data<br>✔ Zebra BI<br>✔ White label<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/rto-vehicle-registration-analysis-white-label)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiM2JlMDM0M2YtODg1NC00MmJjLWJmMTItMWRjZTg2NzQ5NjNkIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 
 ### Calculators & Tools
 
-| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
+| 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live Report |
 |---|---|---|---|---|
 | [**BMI Calculator**](https://github.com/VizbbyRaj/bmi-calculator) | An interactive BMI calculator built entirely in Power BI: enter height (ft/in or cm), weight (kg or lbs), gender and age, and the report computes BMI, colours a body… | ✔ What-if parameters<br>✔ Interactive tool<br>✔ Health<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/bmi-calculator)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNTE2YmQ4MDYtNDcxNy00MDY3LTgxN2QtNjVhODZkN2RlMDU0IiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**PPF Investment Calculator**](https://github.com/VizbbyRaj/ppf-investment-calculator) | A Public Provident Fund calculator: enter yearly investment, period and interest rate to see total investment, interest earned, maturity amount, return rate and a… | ✔ Personal finance<br>✔ What-if parameters<br>✔ 1 report page | [📂 Repo](https://github.com/VizbbyRaj/ppf-investment-calculator)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiMjI4Yjc5MTYtNzkzYi00MTUzLWEwMTQtZDVhNjM3OWE1NGRhIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
