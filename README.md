@@ -111,7 +111,7 @@ Every project below has its own repository with a full write-up (pages, KPIs and
 ### Digital Marketing & Ads
 
 | 🚧 Project | 📝 What it shows | 🎯 Key features | 🔗 📂 Repo Links | 📊 Live report |
-|---|---|---|---|
+|---|---|---|---|---|
 | [**Google Ads Lead Generation Report**](https://github.com/VizbbyRaj/google-ads-lead-generation-report) | A four-page Google Ads lead-gen report: spend, CTR, CPC, conversions, conversion rate and cost per conversion by campaign type, with conversion breakdowns, keyword… | ✔ Google Ads<br>✔ Keywords<br>✔ Excel source<br>✔ 4 report pages | [📂 Repo](https://github.com/VizbbyRaj/google-ads-lead-generation-report)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiN2Q2ZWUzOGUtMjRhOS00Njg3LTk5NmEtYjA4NzI4OGZkNDMyIiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 | [**Meta Ads Performance Report**](https://github.com/VizbbyRaj/meta-ads-performance-report) | A lead-generation dashboard for Meta (Facebook, Instagram, Messenger, Audience Network) campaigns with a personalised greeting, dynamic spend narrative,… | ✔ Meta<br>✔ Lead generation<br>✔ Excel source<br>✔ 3 report pages | [📂 Repo](https://github.com/VizbbyRaj/meta-ads-performance-report)<br>[📊 Live report](https://app.powerbi.com/view?r=eyJrIjoiNTY3OGFiZmMtNjU0MS00OWYzLTg3Y2YtMmE0NzNmNjY2NTg3IiwidCI6Ijk4Y2FlMGI0LThiM2ItNGYzYS04M2NlLTg2ZDUzY2MxN2ZlZiJ9) |
 
